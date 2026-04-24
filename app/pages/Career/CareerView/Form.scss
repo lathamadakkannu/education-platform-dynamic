@@ -1,0 +1,211 @@
+
+.formContainer {
+    //background-color: #3e3bb0;
+    width: 90%;
+    margin:0 auto;
+    border-radius: 8px;
+    padding: 20px;
+
+    .applyBtn {
+        display: flex;
+        justify-content: flex-end;
+    
+        button {
+            all: unset;
+            color: white;
+            background: #5751E1;
+            border-radius: 10px;
+            padding: 8px 25px;
+            font-size: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+    
+            &:hover {
+                background: #4647b1;
+            }
+        }
+    }
+    
+
+    h3 {
+        font-size: 28px;
+        margin-top: 20px;
+        padding-bottom: 20px;
+        color: #333; 
+    }
+
+    .inputContainer {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .inputs {
+        flex: 1;
+        padding: 0;
+         
+        .errorMessage {
+            color: rgb(222, 18, 18);
+            font-size: 14px;
+            margin-top: 5px;
+            display: block;
+        }
+
+        label {
+            color: #333; 
+            font-size: 20px;
+            padding: 15px 0px;
+            display: block;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 13px;
+            font-size: 16px;
+            border: 2px solid #ddd; 
+            border-radius: 4px;
+            transition: border-color 0.3s;
+
+            &:focus {
+                outline: none;
+                border-color: #5751E1; 
+                box-shadow: 0 0 5px rgba(87, 81, 225, 0.3);
+            }
+        }
+    }
+
+    .fileUpload {
+        
+        h3 {
+            font-size: 20px;
+            color: #333;
+        }
+
+        .errorMessage {
+            color: rgb(222, 18, 18);
+            font-size: 14px;
+            margin-top: 5px;
+            display: block;
+        }
+
+        .fileUploadContainer {
+            border: 2px dashed #aaa;
+            text-align: center;
+            border-radius: 4px;
+            position: relative;
+            padding: 10px;
+
+           
+
+            .fileUploadContent {
+                padding: 20px;
+            }
+
+            svg {
+                font-size: 60px;
+                padding: 10px;
+                color: #5751E1;
+            }
+
+            p {
+                color: #333;
+                font-size: 15px;
+            }
+
+            .fileSizeInfo {
+                font-size: 13px;
+                margin-top: 5px;
+            }
+
+            input[type="file"] {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                opacity: 0;
+                cursor: pointer;
+            }
+        }
+    }
+
+    .Btns {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin: 20px 0px;
+
+        .submitBtn {
+            margin-top: 10px;
+
+            button {
+                all: unset;
+                background-color: #5751E1;
+                color: white;
+                padding: 8px 25px;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 16px;
+                transition: background-color 0.3s;
+                font-weight: bold;
+
+                &:hover {
+                    background-color: #3e3bb0;
+                }
+            }
+        }
+
+        .closeBtn {
+            margin-top: 10px;
+
+            button {
+                all: unset;
+                background-color: white;
+                border: 1px solid gray;
+                color: #E15757;
+                padding: 8px 25px;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: bold;
+
+                &:hover {
+                    background-color: #E15757;
+                    color: white;
+                    border: none;
+                }
+            }
+        }
+    }
+
+    @media (min-width: 300px) and (max-width: 599px) {
+        .inputContainer {
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .inputs {
+            margin-bottom: 15px;
+        }
+    }
+
+    @media (min-width: 600px) and (max-width: 1023px) {
+        .inputContainer {
+            width: 100%;
+        }
+    }
+
+  
+    @media (max-width: 1024px) {
+        .inputContainer {
+            width: 100%;
+
+        }
+    }
+}

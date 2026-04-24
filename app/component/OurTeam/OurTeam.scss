@@ -1,0 +1,140 @@
+// Section Six
+.teamContainer {
+    padding: 20px;
+  
+    h2 {
+      font-size: 38px;
+      text-align: center;
+      padding: 10px 0;
+    }
+  
+    span {
+      color: #5751e1;
+    }
+  
+    p {
+      font-size: 20px;
+      color: #5751e1;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px;
+    }
+  
+    .imageSliders {
+      background: #f5f7fe;
+      
+      .cardSliderContainer {
+        display: flex;
+        align-items: center;
+        position: relative;
+  
+        .navButton {
+          border: none;
+          border-radius: 50%;
+          cursor: pointer;
+          padding: 10px;
+          z-index: 10;
+          color: white;
+          background-color: #5751e1;
+        
+          &:hover {
+            background-color: #4741b0;
+          }
+        
+          &:disabled {
+            background-color: #585353; 
+            opacity: 0.5; 
+          }
+        }
+        
+        .cardslider {
+          display: flex;
+          overflow: hidden;
+          transition: transform 0.3s ease;
+          padding: 25px 0;
+  
+          .cardWrapper {
+            display: flex;
+            transition: transform 0.3s ease;
+  
+            .cardItem {
+              position: relative;
+              padding: 20px;
+              min-width: 100%;
+  
+              @media (min-width: 600px) {
+                min-width: calc(100% / 2);
+              }
+  
+              @media (min-width: 1024px) {
+                min-width: calc(100% / 4);
+              }
+            }
+          }
+  
+          .cardImages {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            
+          }
+        }
+  
+        .teamDetails {
+          position: absolute;
+          bottom: 5px;
+          background: white;
+          border-radius: 10px;
+          width: 90%;
+          box-shadow: 4px 6px 3px rgb(177, 178, 178);
+  
+          @media (min-width: 300px) and (max-width: 599px) {
+            left: 12%;
+            width: 75%;
+  
+            h4 {
+              font-size: 16px;
+              text-align: center;
+            }
+  
+            p {
+              font-size: 13px;
+              color: #636363;
+            }
+          }
+  
+          @media (min-width: 600px) and (max-width: 1023px) {
+            left: 12.5%;
+            width: 75%;
+            padding: 4px;
+  
+            h4 {
+              font-size: 17px;
+              text-align: center;
+            }
+  
+            p {
+              font-size: 15px;
+              color: #636363;
+            }
+          }
+  
+          @media (min-width: 1024px) {
+            left: 10%;
+            width: 80%;
+        
+            h4 {
+              font-size: 20px;
+              text-align: center;
+            }
+  
+            p {
+              font-size: 16px;
+              color: #636363;
+              padding: 5px;
+            }
+          }
+        }
+      }
+    }
+  }

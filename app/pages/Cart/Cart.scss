@@ -1,0 +1,109 @@
+.cart {
+  .cart-container {
+    width: 85%;
+    margin: 0 auto;
+    padding: 30px 0;
+    .cart-container-head {
+        margin-bottom: 15px;
+
+    }
+    .cart-container-content {
+      width: 100%;
+
+      .cart-container-lists {
+        width: 100%;
+
+        .cart-lists-head {
+          width: 100%;
+          padding-bottom: 15px;
+          display: flex;
+          justify-content: space-between;
+border-bottom: 1px solid #e6e4e4;
+          .cart-lists-title {
+            width: 60%;
+          }
+          .cart-lists-price {
+            width: 20%;
+            text-align: center;
+          }
+          .cart-lists-icon {
+            width: 20%;
+            text-align: center;
+
+          }
+        }
+        .cart-lists {
+          width: 100%;
+          border-bottom: 1px solid #e6e4e4;
+            padding: 5px 0;
+          display: flex;
+          justify-content: space-between;
+
+          .cart-lists-title {
+            width: 60%;
+            .cart-course-card {
+              display: flex;
+              .cart-course-card-img {
+                width: 200px;
+
+                img {
+                  width: 100%;
+                }
+              }
+              .cart-course-card-text {
+                margin-left: 10px;
+              }
+            }
+          }
+          .cart-lists-total{
+            width: 60%;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            text-align: center;
+
+          }
+          .cart-lists-price {
+            width: 20%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+          }
+          .cart-lists-icon {
+            width: 20%;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            h3{
+                font-size:1.5rem;
+                color: red;
+                cursor: pointer;
+
+            }
+          }
+        }
+        .b-none{
+            border: none;
+        }
+      }
+    }
+  }
+}
+.btn {
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    background-color: var(--primary-color);
+    border: none;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1rem;
+  
+  
+  }

@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+} 
+
+html,
+body {
+  font-family: "Poppins", serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:root {
+  --navbar-bg: #171c24;
+  --navbar-hover-color: #ff3d00;
+  --icon-color: #fff;
+  --background-color: #14181f;
+
+  --primary-color: #5751e1;
+  --highlight-color: #ab8262;
+  --hover-color:  var(--primary-color);
+
+  --sidemenu-bg: #ffffff;
+  --sidemenu-item-color: #ff0000;
+  --sidemenu-icon-color: #333333;
+  --sidemenu-btn-hover:  var(--primary-color);
+  --sidemenu-btn-active: var(--primary-color);
+  --sidemenu-btn-active-text: #ffffff;
+  --btn-background-color: var(--primary-color);
+  
+  --sidemenu-btn-hover-text: #ffffff;
+
+
+
+}
+html {
+  font-size: 18px;
+}
+
+@media (max-width: 1382px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Adjust base font size for even smaller screens */
+@media (max-width: 1280px) {
+  html {  
+    font-size: 14px;
+  }
+}
+
+
+.course-cards {
+  padding: 40px 0;
+
+  
+  .course-cards-container {
+    
+    .course-cards-head {
+    
+      position: relative;
+      width: 85%;
+      margin: 0 auto;
+      padding-bottom: 40px;
+      text-align: center;
+     .t-start{
+      text-align: start;
+     }
+      p{
+      width: 85%;
+      margin: 0 auto;
+
+        text-align: center;
+      }
+      .navButtonprev {
+        position: absolute;
+        z-index: 3;
+        border: none;
+        background-color: transparent;
+        cursor: pointer;
+        svg {
+          font-size: 3rem;
+        }
+      }
+      .left {
+        top: 200%;
+        left: -6%;
+      }
+      .right {
+        top: 200%;
+        right: -6%;
+      }
+      @media screen and (min-width: 300px) {
+        .navButtonprev {
+         
+          svg {
+            font-size: 2rem;
+          }
+        }
+        .left {
+          top: 170%;
+          left: -8%;
+        }
+        .right {
+          top: 170%;
+          right: -6%;
+        }
+      }
+    }
+
+    .c-h {
+      width: 85%;
+      margin: 0 auto;
+      overflow: hidden;
+      .course-cards-lists {
+        display: flex;
+        gap: 20px;
+        transition: transform 0.5s ease;
+
+        .course-card1 {
+          width: calc(25% - 20px);
+          flex-shrink: 0; /* Prevent cards from shrinking */
+          background: #f8f8f8;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-start;
+          border: 1px solid #e5e5e5;
+          border-radius: 8px;
+          transition: transform 0.3s ease;
+         
+          .cardImage {
+            width: 100%;
+            .image {
+              width: 100%;
+            height: 150px;
+            border-radius: 8px 8px 0 0;
+            object-fit: cover;
+            object-position: center;
+            }
+          }
+          .cardText {
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+
+            .cardLink {
+              text-decoration: none;
+              color: inherit;
+            }
+            .cardTitle {
+              font-size: 0.9rem;
+              margin-top: 10px;
+            }
+            .cardDescription {
+              font-size: 0.9rem;
+              text-align: justify;
+            }
+
+            .amount {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              font-size: 1rem;
+
+              .amtBtn {
+                background-color: #5751e1;
+                color: #fff;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                  background-color: #003f7d;
+                }
+              }
+            }
+          }
+
+          @media screen and (min-width: 300px) {
+            width: calc(100% - 20px); /* 4 cards per row, accounting for gaps */
+          }
+          @media screen and (min-width: 600px) {
+            width: calc(33.33% - 20px); /* 4 cards per row, accounting for gaps */
+          }
+          @media screen and (min-width: 1024px) {
+            width: calc(25% - 20px); 
+            }
+        }
+      }
+    }
+  }
+}
+
+// Responsive adjustments
+@media screen and (max-width: 1024px) {
+  .course-cards-lists {
+    .course-card1 {
+      width: calc(50% - 20px);
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .course-cards-lists {
+    .course-card1 {
+      width: 100%;
+    }
+  }
+}

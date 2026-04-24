@@ -1,0 +1,109 @@
+.events {
+  .events-container {
+    width:90%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+
+    .events-head {
+      padding: 20px 0;
+      text-align: center;
+
+      h1 {
+        font-size: 2.5rem;
+        color: #333;
+      }
+    }
+
+    .events-contents {
+
+      .events-cards {
+        display: flex;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 20px;
+
+        .events-card1 {
+          overflow: hidden;
+          border-radius: 10px;
+          width: 100%;
+          background: #fff;
+          box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 8px;
+          transition: transform 0.3s, box-shadow 0.3s;
+
+          @media (min-width: 1025px) {
+            width: 32%;
+          }
+
+          &:hover {
+            transform: scale(1.05);
+            box-shadow: rgba(0, 0, 0, 0.2) 0px 6px 12px;
+          }
+
+          .events-card1-image {
+            width: 100%;
+
+            img {
+              width: 100%;
+              height: 180px;
+              border-radius: 10px 10px 0 0;
+              object-fit: cover;
+              object-position: center;
+            }
+          }
+
+          .events-card1-text {
+            padding: 10px 15px;
+
+            a {
+              text-decoration: none;
+              color: #333;
+
+              h2 {
+                font-size: 1.3rem;
+                color: var(--primary-color);
+              }
+
+              p {
+                font-size: 1rem;
+                margin: 5px 0;
+                color: #666;
+
+                &:last-child {
+                  font-weight: bold;
+                  color: var(--secess);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+   
+    .events-cards {
+
+      .events-card1 {
+        width: 32%;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+        .events-cards {
+
+      .events-card1 {
+        width: calc(50% - 20px);
+      }
+    }
+  }
+
+  @media (max-width: 380px) {
+    .events-cards {
+      .events-card1 {
+        width: 100%;
+      }
+    }
+  }
+}

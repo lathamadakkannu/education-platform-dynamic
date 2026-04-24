@@ -1,0 +1,163 @@
+.blogContainer {
+  width: 90%;
+  margin: 0 auto;
+
+  .articlesContainer {
+
+    h2 {
+      font-size: 2rem;
+      color: #5751e1;
+
+    }
+
+    h4 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .articleRow {
+      display: grid;
+      gap: 20px; // Consistent gap between cards
+      margin-bottom: 40px;
+
+      @media (min-width: 300px) and (max-width: 599px) {
+        grid-template-columns: 1fr;
+      }
+
+      @media (min-width: 600px) and (max-width: 1023px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @media (min-width: 1024px) {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .articleClick {
+      cursor: pointer;
+
+      .articleCol {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-height: 100%; 
+      
+        .articleCard {
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between; 
+          height: 100%; 
+          box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+          border-radius: 8px;
+          overflow: hidden;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+          &:hover {
+            transform: translateY(-5px);
+            box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 20px;
+          }
+
+          .articleImg {
+            width: 100%;
+            img {
+              width: 100%;
+              height: 200px; 
+              object-fit: cover;
+            }
+          }
+
+          .articleDetails {
+            flex-grow: 1; 
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            h1{
+              font-size: 1.1rem;
+              line-height: 1.2;
+              margin-bottom: 0.5rem;
+            }
+
+            p {
+              font-size: .9rem;
+              color: #333;
+            }
+
+            h5 {
+              font-size: 0.9rem;
+              color: #858585;
+            }
+          }
+
+          .articleIcons {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            p {
+              font-size: .9rem;
+              font-weight: 500;
+              color: #333;
+            }
+
+            span {
+              display: flex;
+              align-items: center;
+              font-size: .9rem;
+              svg {
+                color: black;
+                margin-right: 5px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Media Queries for Smaller Devices
+@media (max-width: 599px) {
+  .blogContainer {
+    padding: 1rem;
+
+    .articlesContainer {
+      h2,
+      h4 {
+        text-align: center;
+        font-size: 1.5rem;
+      }
+    }
+  }
+}
+
+// Medium Devices (Tablets)
+@media (min-width: 600px) and (max-width: 1023px) {
+  .blogContainer {
+    padding: 2rem;
+
+    .articlesContainer {
+      h2,
+      h4 {
+        font-size: 1.8rem;
+      }
+    }
+  }
+}
+
+// Larger Devices (Desktops)
+@media (min-width: 1024px) {
+  .blogContainer {
+    padding: 2rem 0;
+
+    .articlesContainer {
+      h2 {
+        font-size: 2.2rem;
+      }
+
+      h4 {
+        font-size: 2rem;
+      }
+    }
+  }
+}

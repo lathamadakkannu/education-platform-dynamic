@@ -1,0 +1,167 @@
+//third section
+
+
+.careerDescriptionContainer {
+    width: 90%;
+    margin: 0 auto;
+
+    .careerImage {
+        width: 100%;
+        padding: 10px;
+
+        img{
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+    }
+  
+    .descriptionData {
+        display: flex;
+        padding:10px 0px;
+  
+        .descriptionHead {
+            padding: 20px;
+  
+            h3 {
+                font-size: 32px;
+            }
+        }
+  
+     
+    }
+  
+    .descriptionContent {
+        padding: 10px;
+  
+        span {
+            font-weight: bold;
+            font-size: 21px;
+        }
+  
+        p {
+            font-size: 20px;
+            padding: 10px;
+        }
+    }
+  
+    .descriptionDetails {
+        padding: 10px;
+  
+        h3 {
+            font-size: 22px;
+            padding: 10px;
+        }
+  
+        span {
+            font-weight: bold;
+            font-size: 21px;
+        }
+  
+        p {
+            font-size: 20px;
+            padding: 10px;
+        }
+    }
+}
+
+  
+  // Mobile Styles
+  @media (min-width: 300px) and (max-width: 599px) {
+    .careerDescriptionContainer {
+        .descriptionData {
+            flex-direction: column;
+  
+            .descriptionHead {
+                h3 {
+                    font-size: 26px;
+                }
+            }
+  
+            .descriptionBtn {
+                margin-left: 0;
+  
+                button {
+                    padding: 12px 30px; 
+                    font-size: 16px; 
+                }
+            }
+        }
+  
+        .descriptionContent, .descriptionDetails {
+            padding: 10px;
+  
+            span {
+                font-size: 18px;
+            }
+  
+            p {
+                font-size: 16px; 
+            }
+        }
+    }
+  }
+  
+  // Tablet Styles
+  @media (min-width: 600px) and (max-width: 1023px) {
+    .careerDescriptionContainer {
+        .descriptionData {
+            .descriptionHead {
+                h3 {
+                    font-size: 30px; 
+                }
+            }
+  
+            .descriptionBtn {
+                button {
+                    padding: 15px 50px; 
+                    font-size: 18px; 
+                }
+            }
+        }
+  
+        .descriptionContent, .descriptionDetails {
+            span {
+                font-size: 20px; 
+            }
+  
+            p {
+                font-size: 18px; 
+            }
+        }
+    }
+  }
+  
+  // Laptop Styles
+  @media (max-width: 1024px) {
+    .careerDescriptionContainer {
+        .descriptionData {
+            .descriptionHead {
+                h3 {
+                    font-size: 32px; 
+                }
+            }
+  
+            .descriptionBtn {
+                button {
+                    padding: 15px 60px;
+                    font-size: 20px;
+                }
+            }
+        }
+  
+        .descriptionContent, .descriptionDetails {
+            span {
+                font-size: 21px;
+            }
+  
+            p {
+                font-size: 20px;
+            }
+        }
+    }
+  }
+  
+
+
+  

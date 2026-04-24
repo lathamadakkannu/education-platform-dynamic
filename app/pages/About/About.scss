@@ -1,0 +1,443 @@
+.about {
+  width: 90%;
+  margin: 0 auto;
+  // margin-top:80px;
+}
+
+//First Section
+
+.aboutContainer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+
+  .aboutImg {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      top: 3%;
+      max-width: 100%;
+      height: auto;
+      // border: 5px solid black;
+    }
+  }
+
+  .aboutContent {
+    width: 50%;
+    padding: 25px;
+
+    h3 {
+      font-size: 45px;
+      //word-spacing: 5px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #7d7d7d;
+      // margin-bottom: 20px;
+      line-height: 1.9;
+    }
+    .shortDescription {
+      margin-bottom: 1rem;
+    }
+    span {
+      color: #5751e1;
+    }
+
+    .aboutDetails {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+      .aboutCompany,
+      .aboutTeam {
+        display: flex;
+        // align-items: center;
+        // margin-right: 20px;
+        padding: 0px 3px;
+
+        @media (max-width: 599px) {
+          margin-right: 0;
+          margin-bottom: 10px;
+        }
+      }
+
+      .aboutBtn {
+        button {
+          all: unset;
+          background-color: #5751e1;
+          border-radius: 5px;
+          color: white;
+          padding: 0.5rem 1rem;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 20px;
+          cursor: pointer;
+          transition: background-color 0.3s;
+        }
+
+        button:hover {
+          background-color: #4a4ed1;
+        }
+      }
+
+      .aboutContact {
+        display: flex;
+        //padding: 10px;
+
+        p {
+          font-weight: bold;
+        }
+      }
+
+      .icon {
+        padding-right: 10px;
+        display: flex;
+        justify-content: center;
+        svg {
+          font-size: 50px;
+          color: #5751e1;
+          //margin-right:5px;
+        }
+      }
+
+      .info {
+        h4 {
+          font-size: 22px;
+          font-weight: bold;
+        }
+        p {
+          font-size: 20px;
+        }
+      }
+    }
+  }
+}
+
+// Second Section
+.aboutDetailContainer {
+  .platformContainer {
+    padding: 20px;
+
+    h3 {
+      font-size: 25px;
+      color: #5751e1;
+      padding: 10px;
+    }
+
+    p {
+      padding: 10px !important;
+      font-size: 20px;
+    }
+  }
+
+  .missionVisionContainer {
+    display: flex;
+    padding: 20px;
+    width: 100%;
+justify-content: space-between;
+    .mission,
+    .vision {
+      h3 {
+        font-size: 25px;
+        color: #5751e1;
+        padding: 10px;
+      }
+
+      p {
+        padding: 10px;
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+// Third Section
+
+.approachContainer {
+  display: flex;
+  padding: 20px;
+
+  .approachImg {
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    //padding: 20px;
+
+    img {
+      // width:50% ;
+      height: 40vh;
+      //padding: 20px;
+    }
+  }
+
+  .approachDetails {
+    width: 50%;
+    padding: 10px 20px 10px 0px;
+    box-sizing: border-box;
+
+    h3 {
+      font-size: 40px;
+      //word-spacing: 5px;
+      padding: 10px 0;
+    }
+
+    span {
+      color: #5751e1;
+    }
+
+    p {
+      padding: 10px 0px;
+      font-size: 20px;
+      //line-height:40px;
+      line-height: 2;
+    }
+  }
+}
+
+// Fourth Section
+.functionContainer {
+  display: flex;
+  padding: 20px;
+
+  .functionContents {
+    .functionDetails {
+      width: 75%;
+      //padding: 10px 5px;
+
+      h3 {
+        font-size: 24px;
+        color: #5751e1;
+        padding: 5px;
+      }
+
+      p {
+        padding: 5px;
+        font-size: 20px;
+      }
+    }
+  }
+
+  .functionImg {
+    //width: 60%;
+    img {
+      width: 100%;
+      height: 50vh;
+      //padding: 10px;
+    }
+  }
+}
+
+// Section Five
+
+.capabilityContainer {
+  padding: 20px;
+  margin-bottom: 1rem;
+  h2 {
+    font-size: 38px;
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 1rem;
+  }
+
+  span {
+    color: #5751e1;
+  }
+
+  .capabilityContent {
+    display: flex;
+    align-items: flex-start;
+
+    &:not(:last-child) {
+      margin-bottom: 20px;
+    }
+
+    .tickIcon {
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #5751e1;
+      border-radius: 50%;
+      svg {
+        color: #ffff;
+        font-size: 20px;
+      }
+    }
+
+    .capabilityDetails {
+      width: 100%;
+      padding-left: 10px;
+
+      h3 {
+        font-size: 24px;
+        color: #5751e1;
+        // padding: 10px 0;
+      }
+
+      p {
+        padding: 10px 0;
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+// Media Queries
+@media (min-width: 300px) and (max-width: 599px) {
+  .aboutContainer {
+    flex-direction: column;
+
+    .aboutImg,
+    .aboutContent {
+      width: 100%;
+    }
+
+    .aboutDetails {
+      flex-direction: column;
+    }
+
+    .aboutDetailContainer {
+      flex-direction: column;
+    }
+  }
+
+  .capabilityContainer {
+    .capabilityContent {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  .functionContainer {
+    flex-direction: column;
+
+    .functionContents {
+      width: 100%;
+
+      .functionDetails {
+        width: 100%;
+      }
+    }
+
+    .functionImg {
+      width: 100%;
+      padding: 20px;
+      img {
+        height: 60vh;
+      }
+    }
+  }
+
+  .approachContainer {
+    flex-direction: column;
+
+    .approachImg {
+      width: 100%;
+
+      img {
+        width: 100%;
+        //height: 50vh;
+        padding: 20px;
+      }
+    }
+
+    .approachDetails {
+      width: 100%;
+      padding: 10px;
+    }
+  }
+
+  .missionVisionContainer {
+    flex-direction: column;
+    .mission,
+    .vision {
+      width: 100% !important;
+    }
+  }
+}
+@media (min-width: 600px) and (max-width: 1023px) {
+  .aboutContainer {
+    //flex-direction: row;
+    display: block;
+    .aboutImg {
+      width: 100%;
+    }
+    .aboutContent {
+      width: 100%;
+    }
+  }
+
+  .missionVisionContainer {
+    flex-direction: row;
+    .mission,
+    .vision {
+      width: calc(50% - 20px) !important;
+    }
+  }
+
+  .capabilityContainer {
+    .capabilityContent {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .capabilityDetails {
+      width: calc(50% - 30px);
+    }
+  }
+  .functionContainer {
+    .functionContents {
+      flex-direction: row;
+      justify-content: space-between;
+
+      .functionDetails {
+        width: 100%;
+      }
+    }
+
+    .functionImg {
+      width: 80%;
+      padding: 20px;
+    }
+  }
+  .approachContainer {
+    flex-direction: column;
+
+    .approachImg {
+      width: 100%;
+      padding: 20px;
+
+      img {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+      }
+    }
+
+    .approachDetails {
+      width: 100%;
+      padding: 20px;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .functionContainer {
+    flex-direction: column;
+  }
+  .approachImg {
+    img {
+      width: 50%;
+      height: 50vh;
+      padding: 20px;
+    }
+  }
+}

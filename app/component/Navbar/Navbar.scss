@@ -1,0 +1,434 @@
+$primary-color: var(--primary-color);
+$secondary-color: #ffffff;
+$hover-color: #ffffff;
+$transition-speed: 0.3s;
+$menu-max-height: 500px; 
+
+.navbarMain {
+  position: sticky;
+  width: 100%;
+  top: 0;
+  z-index: 99;
+
+.navbarContainer {
+  background-color: $primary-color;
+  padding:  15px;
+  position: relative;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  @media (max-width: 854px) {
+    padding: 0.5rem;
+  }
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  .userSection{
+    display: flex;
+    align-items: center;
+
+
+    .navIconBefore{
+      display: flex;
+      color: #ffffff;
+
+      :hover{
+        color: #ffffff;
+      }
+      svg{
+        cursor: pointer;
+        margin-left: 10px;
+        font-size: 1.4rem;
+        color: #ffffff;
+
+      }
+
+      .signinDiv{
+        :hover{
+          color: #ffffff;
+
+        }
+        a{
+        display: -webkit-inline-box;
+        }
+        p{
+          padding: 0px 0px 0px 5px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .navIconsUpdate{
+      display: flex;
+      align-items: center;
+
+      :hover{
+        color: rgb(255, 255, 255);
+      }
+      svg{
+        
+        cursor: pointer;
+        margin-right: 5px;
+        font-size: 1.8rem;
+        color: rgb(255, 255, 255);
+
+      }
+
+      p{
+        padding: 0px 5px 0px 15px;
+        cursor: pointer;
+        color: rgb(255, 255, 255);
+      }
+
+      span {
+        cursor: pointer;
+        color: $secondary-color;
+        list-style: none;
+        display: flex;
+        align-items: center;
+        a {
+          color: $secondary-color;
+          text-decoration: none;
+          font-size: 1.1rem;
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: $hover-color;
+          }
+        }
+        &.hasDropdown {
+          position: relative;
+
+          
+          svg{
+          margin-top:3px;
+            :hover {
+              color: $hover-color;
+            }
+          }
+
+          .dropdownIcon {
+            font-size: 0.75rem;
+            margin-left: 0.25rem;
+          }
+        }
+      }
+      .dropdown.open {
+        display: block;
+      }
+      
+      .dropdown {
+        width: 200px;
+        display: none;
+        position: absolute;
+        top: 57px;
+        right: -14px;
+        background-color: $primary-color;
+        padding: 0.5rem 0;
+        z-index: 999;
+        // text-decoration: none;
+
+
+        li {
+          padding: 0.5rem 1rem;
+         list-style: none;
+         text-align: end;
+         
+          a {
+            text-decoration: none;
+            &:hover {
+              color: $hover-color !important;
+            }
+          }
+        }
+        .hasDropdown{
+          li{
+            a{
+              color: #fff;
+            }
+          }
+        }
+      }
+
+      @media (max-width: 854px) {
+        .dropdown {
+          width: 200px;
+          display: none;
+          top: 30px;
+          right: -6px;
+
+        }
+      }
+    
+  }
+
+
+}
+
+  .navIcons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 65%;
+
+    @media (max-width: 854px) {
+      flex-direction: row-reverse;
+    }
+
+    .logo {
+      img {
+        width: 200px;
+        height: auto;
+        @media (max-width: 854px) {
+            width: 120px;
+          }
+      }
+    }
+
+    .menuToggle {
+      display: none;
+      cursor: pointer;
+      font-size: 2rem;
+      color: $secondary-color;
+
+      @media (max-width: 854px) {
+        display: block;
+      }
+    }
+
+    .navItems {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      margin: 0;
+
+      li {
+        cursor: pointer;
+        color: $secondary-color;
+ 
+
+        a {
+          color: $secondary-color;
+          text-decoration: none;
+          font-size: 1.1rem;
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: $hover-color;
+          }
+        }
+        &.hasDropdown {
+          position: relative;
+
+          
+          svg{
+          margin-top:3px;
+            :hover {
+              color: $hover-color;
+            }
+          }
+
+          .dropdownIcon {
+            font-size: 0.75rem;
+            margin-left: 0.25rem;
+          }
+        }
+      }
+      .dropdown.open {
+        display: block;
+      }
+      
+      .dropdown {
+        width: 200px;
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: -6px;
+        background-color: $primary-color;
+        padding: 0.5rem 0;
+        z-index: 999;
+
+        li {
+          padding: 0.5rem 1rem;
+         list-style: none;
+         
+          a {
+            text-decoration: none;
+            &:hover {
+              color: $hover-color !important;
+            }
+          }
+        }
+        .hasDropdown{
+          li{
+            a{
+              color: #fff;
+            }
+          }
+        }
+      }
+
+      @media (max-width: 854px) {
+        max-height: 0;  
+        overflow: hidden;  
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #5751e1;
+        padding: 1rem 0;
+        z-index: 1000;
+        opacity: 0;
+        transition: max-height $transition-speed ease,
+        opacity $transition-speed ease;
+        padding: 20px;
+
+        li {
+          padding: 0.75rem 0;
+
+          a {
+            color:#fff;
+
+            &:hover {
+              color: #fff;
+            }
+          }
+        }
+
+        &.active {
+          max-height: $menu-max-height; 
+          opacity: 1;
+        }
+
+        .dropdown {
+        position: initial!important;
+        }
+      }
+    }
+  }
+
+  .rightMenu {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 35%;
+    justify-content: flex-end;
+
+
+    .helloText,
+    .signInText {
+      color: $secondary-color;
+      font-size: 1rem;
+      cursor: pointer;
+
+      &:hover {
+        color: $hover-color;
+      }
+    }
+
+    .icon {
+      font-size: 1.3rem;
+      cursor: pointer;
+      color: $secondary-color;
+      transition: color $transition-speed ease;
+
+      &:hover {
+        color: lighten($secondary-color, 20%);
+      }
+    }
+
+    @media (max-width: 854px) {
+      .helloText,
+      .signInText {
+        font-size: 0.9rem;
+      }
+
+      .icon {
+        font-size: 1.2rem;
+      }
+    }
+
+  }
+}
+}
+
+.search-icon{
+  border: none;
+  background-color: transparent;
+
+  svg{
+        
+    cursor: pointer;
+    margin-right: 5px;
+    font-size: 1.8rem;
+    color: rgb(255, 255, 255);
+
+  }
+}
+
+.search-box {
+    position: absolute;
+    z-index: 9999;
+    max-width: 555px;
+    padding: 0 0 0 10px ;
+    width: 90%;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.2s linear;
+    border-radius:50px;
+    background-color: white;
+    display:flex ;
+    align-items: center;
+    justify-content: space-between;
+    left: 25%;
+    top: 26%;
+  svg{
+    font-size: 1.2rem;
+  }
+
+ input {
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    margin-left: 10px;
+  }
+
+  .clear-btn {
+    background: none;
+    border: none;
+    color: #888;
+    cursor: pointer;
+    margin-left: 8px;
+    font-size: 14px;
+    &:hover {
+      color: #555;
+    }
+  }
+  
+  .search-btn{
+    cursor: pointer;
+    background: #5751e1;
+    padding: 10px 30px;
+    color: white;
+    font-size: 1rem;
+    border: 4px solid white;
+    border-radius: 50px
+  }
+
+  
+  @media (max-width: 854px) {
+    left: 20px;
+    top: 51px;
+    box-shadow: 3px 4px 7px 1px #adaaaad1;
+  }
+  
+}
+.active {
+  opacity: 1;
+  pointer-events: auto;
+}
